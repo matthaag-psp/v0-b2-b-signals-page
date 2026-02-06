@@ -1,6 +1,6 @@
 'use client'
 
-import { ArrowUpDownIcon, ArrowUpIcon, ArrowDownIcon, MoreHorizontalIcon, StarIcon } from 'lucide-react'
+import { ArrowUpDownIcon, ArrowUpIcon, ArrowDownIcon, MoreHorizontalIcon } from 'lucide-react'
 import {
   Table,
   TableBody,
@@ -145,14 +145,7 @@ export function JobPostingsTable({ jobs, sortField, sortDirection, onSort, onRow
                   </div>
                 </TableCell>
                 <TableCell className="text-muted-foreground">{job.jobTitle}</TableCell>
-                <TableCell>
-                  <div className="flex items-center gap-1">
-                    <span className="text-muted-foreground">{job.companyName}</span>
-                    {job.accountMatch && (
-                      <StarIcon className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
-                    )}
-                  </div>
-                </TableCell>
+                <TableCell className="text-muted-foreground">{job.companyName}</TableCell>
                 <TableCell className="text-primary">{formatDateTime(job.postedDate)}</TableCell>
                 <TableCell className={cn(
                   'text-center',
